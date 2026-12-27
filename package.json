@@ -20,7 +20,8 @@
     "dependency-analysis"
   ],
   "author": "",
-  "license": "ISC",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.TXT",
   "bugs": {
     "url": "https://github.com/SVF-tools/SVF/issues"
   },
